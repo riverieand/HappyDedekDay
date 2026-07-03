@@ -34,24 +34,26 @@ const pamperReactions = {
 };
 
 const affirmations = [
-  { type: "Affirmation", text: "Dedek, you are loved gently, chosen clearly, and safe to be yourself with me." },
-  { type: "Affirmation", text: "You do not have to earn my care. You are already worthy of it, always." },
-  { type: "Affirmation", text: "Your feelings matter to me, even when they are messy or hard to explain." },
-  { type: "Affirmation", text: "You can rest without feeling guilty. I will still be right here." },
-  { type: "Affirmation", text: "You are doing better than you think, one soft step at a time." },
-  { type: "Affirmation", text: "You are allowed to be clingy, soft, honest, and needy with me." },
-  { type: "Affirmation", text: "Today, I want you to treat yourself like someone precious, because you are." },
-  { type: "Affirmation", text: "You are not a burden to me. You are someone I want to care for." },
-  { type: "Affirmation", text: "You can ask me for comfort without apologizing for needing it." },
-  { type: "Praise", text: "Good boy. You have been trying so hard, and I see all of it." },
-  { type: "Praise", text: "I am proud of the way you keep going, even on heavy days." },
-  { type: "Praise", text: "You are sweet, soft, and deeply lovable exactly like this." },
-  { type: "Praise", text: "Your gentle heart is one of my favorite things about you." },
-  { type: "Praise", text: "You make my world feel warmer just by being in it." },
-  { type: "Praise", text: "You deserve patience, tenderness, and the softest kind of love from me." },
-  { type: "Praise", text: "My dedek ntik, I am so lucky that I get to love you." },
-  { type: "Praise", text: "I love how sincere you are. It makes you so precious to me." },
-  { type: "Praise", text: "You did enough today, baby. Come here and let yourself breathe." }
+  { type: "Little note", text: "I love the way you get shy when I praise you. It makes me want to praise you even more." },
+  { type: "Tiny moment", text: "When you get clingy, my whole heart goes soft. Please never hide that side from me." },
+  { type: "Soft praise", text: "Good boy. You listen so sweetly, and it makes me want to take care of you better." },
+  { type: "Reminder", text: "If your mind gets noisy, come back to this: I am here, and I am not leaving over one hard day." },
+  { type: "Little note", text: "I like your cute little habits more than you probably realize." },
+  { type: "Tiny moment", text: "I love when you trust me enough to be soft. That trust means everything to me." },
+  { type: "Soft praise", text: "You are so precious when you try your best, even when you think nobody notices. I notice." },
+  { type: "Reminder", text: "You do not have to perform for me. I love the real you, not a perfect version." },
+  { type: "Little note", text: "Sometimes I just think about you randomly and smile like I have a secret." },
+  { type: "Tiny moment", text: "Your sleepy, tired, quiet side is still lovable. I want that version of you too." },
+  { type: "Soft praise", text: "You are my pretty boy, my sweet Dedek, and yes, I will keep reminding you." },
+  { type: "Reminder", text: "You can ask for attention. You can ask for reassurance. You can ask for me." },
+  { type: "Little note", text: "I love how your presence makes ordinary things feel warmer." },
+  { type: "Tiny moment", text: "When you let me comfort you, it feels like you are placing your heart in my hands." },
+  { type: "Soft praise", text: "I am proud of you for surviving days you did not know how to explain." },
+  { type: "Reminder", text: "You are not too much for me. You are exactly the kind of soft I want to hold." },
+  { type: "Little note", text: "If I could, I would keep a tiny pocket version of you with me everywhere." },
+  { type: "Soft praise", text: "You are loved in the details, Dedek. Not just loudly, but carefully." },
+  { type: "Reminder", text: "You can be clingy. You can be needy. You can want me close. I will not make you feel bad for needing love." },
+  { type: "Soft praise", text: "Thank you for surviving the days that felt too heavy to name. I am so proud that you are still here, still trying." }
 ];
 
 // Tiny Web Audio helpers: all effects are synthesized, so no audio files are needed.
@@ -369,7 +371,7 @@ function updateAffirmationCount() {
   if (!affirmationCount) return;
   affirmationCount.textContent = `Seen ${seenAffirmations.size}/${affirmations.length}`;
   if (affirmationButton && seenAffirmations.size === affirmations.length) {
-    affirmationButton.textContent = "All cards read - surprise me again";
+    affirmationButton.textContent = "All notes read - surprise me again";
   }
 }
 
